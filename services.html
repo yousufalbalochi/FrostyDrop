@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Services</title>
+
+    <style>
+        body {
+            margin:0;
+            font-family:Segoe UI;
+            background:#1e1e2f;
+            color:white;
+        }
+/* ===== NAVBAR ===== */
+.navbar {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 25px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+}
+
+.nav-left {
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.nav-logo {
+    width:50px;
+}
+
+.brand {
+    font-size:20px;
+    font-weight:bold;
+}
+
+.nav-center a {
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:18px;
+    transition:0.2s;
+}
+
+.nav-center a:hover {
+    color:#00e5ff;
+}
+
+.nav-center a.active {
+    color:#00e5ff;
+    border-bottom:2px solid #00e5ff;
+}
+
+.nav-right {
+    font-size:22px;
+}
+        .box {
+            background:#2a2a40;
+            margin:30px auto;
+            padding:20px;
+            width:300px;
+            border-radius:15px;
+            text-align:center;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    
+    <div class="nav-left">
+        <img src="images/1.png" class="nav-logo">
+        <span class="brand">Frosty Drop</span>
+    </div>
+
+    <div class="nav-center">
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="services.html">Services</a>
+    </div>
+
+    <div class="nav-right">
+        🍓 🍍 🍊
+    </div>
+
+</nav>
+
+<div class="box">
+    <h3>🚚 Delivery</h3>
+    <p>Fast home delivery</p>
+</div>
+
+<div class="box">
+    <h3>🎉 Events</h3>
+    <p>Drinks for parties</p>
+</div>
+
+</body>
+</html>

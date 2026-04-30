@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frosty Drop | Premium Chill & Refreshment</title>
+
+<style>
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body {
+    font-family:'Segoe UI', 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+    color:rgb(255, 255, 255);
+}
+
+/* NAVBAR */
+.navbar {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 25px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+/* LEFT */
+.nav-left {
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.nav-logo {
+    width:50px;
+}
+
+.brand {
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* CENTER */
+.nav-center a {
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:28px;
+    transition:0.2s;
+}
+
+.nav-center a:hover {
+    color:#00e5ff;
+}
+
+/* ACTIVE LINK */
+.nav-center a.active {
+    color:#00e5ff;
+    border-bottom:2px solid #00e5ff;
+}
+
+/* RIGHT EMOJIS */
+.nav-right {
+    font-size:22px;
+}
+
+/* MAIN */
+.main {
+    display:flex;
+    align-items:center;
+    justify-content:space-around;
+    padding:50px 40px;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+/* HERO + GLASS */
+.hero, .glass {
+    width:45%;
+    min-width:280px;
+}
+
+/* LOGO TITLE */
+.logo-title {
+    display:flex;
+    align-items:center;
+    gap:15px;
+    font-size:48px;
+    justify-content:center;
+}
+
+.logo-title img {
+    width:80px;
+}
+
+/* HERO */
+.hero {
+    text-align:center;
+}
+
+.hero p {
+    color:#ddd;
+    margin:20px 0;
+}
+
+/* BUTTON */
+.btn {
+    background:#00e5ff;
+    padding:12px 30px;
+    border-radius:30px;
+    color:black;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* GLASS */
+.glass {
+    background:rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    border-radius:25px;
+    padding:25px;
+}
+
+.glass img {
+    width:100%;
+    border-radius:15px;
+    margin-top:15px;
+}
+
+/* INFO CARDS */
+.info-highlights {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    padding:40px;
+}
+
+.info-card {
+    background:rgba(20,20,35,0.6);
+    border-radius:20px;
+    padding:20px;
+    min-width:220px;
+    flex:1;
+}
+
+.info-card h3 {
+    color:#00e5ff;
+    margin-bottom:10px;
+}
+
+.info-card li {
+    list-style:none;
+    margin:6px 0;
+}
+.video-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.video-section h2 {
+    color: #166534;
+    margin-bottom: 15px;
+}
+
+.video-section video {
+    width: 50%;
+    max-width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* FOOTER */
+footer {
+    text-align:center;
+    padding:20px;
+    color:#aaa;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    .main {
+        flex-direction:column;
+    }
+
+    .hero, .glass {
+        width:100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    
+    <div class="nav-left">
+        <img src="1.png" class="nav-logo">
+        <span class="brand">Frosty Drop</span>
+    </div>
+
+    <div class="nav-center">
+        <a href="index.html" class="active">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="products.html">Products</a>
+        <a href="services.html">Services</a>
+    </div>
+
+    <div class="nav-right">
+        🍓 🍍 🍊
+    </div>
+
+</nav>
+
+<!-- MAIN -->
+<div class="main">
+
+    <div class="hero">
+        <h1 class="logo-title">
+            <img src="Logo.png">
+            Frosty Drop
+        </h1>
+
+        <p>Fresh Drinks. Modern Taste. Chill vibes & natural ingredients.</p>
+        <a class="btn" href="products.html">Explore Drinks →</a>
+    </div>
+
+    <div class="glass">
+        <h2>❄️ Welcome to Frosty Drop</h2>
+        <p>Discover refreshing juices, smoothies, iced coffee and more.</p>
+        <img src="Poster.png">
+    </div>
+
+</div>
+
+<!-- EXTRA SECTION -->
+<div class="info-highlights">
+
+    <div class="info-card">
+        <h3>🍹 Best Sellers</h3>
+        <ul>
+            <li>Iced Caramel Cloud</li>
+            <li>Tropical Green Boost</li>
+            <li>Strawberry Smash</li>
+        </ul>
+    </div>
+
+    <div class="info-card">
+        <h3>☕ Services</h3>
+        <ul>
+            <li>Free WiFi</li>
+            <li>Catering</li>
+            <li>Custom Drinks</li>
+        </ul>
+    </div>
+
+    <div class="info-card">
+        <h3>🌿 Why Us?</h3>
+        <ul>
+            <li>Fresh ingredients</li>
+            <li>Organic options</li>
+            <li>Eco-friendly</li>
+        </ul>
+    </div>
+
+</div>
+<div class="video-section">
+    <h2>Watch Our Drinks in Action 🎥</h2>
+    <video controls>
+        <source src="video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</div>
+
+<footer>
+    © 2026 Frosty Drop
+</footer>
+
+</body>
+</html>

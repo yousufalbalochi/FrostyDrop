@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Frosty Drop - Drink Categories | Fresh Juices, Smoothies & More</title>
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI';
+    background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+    color: white;
+}
+
+/* ===== NEW NAVBAR ===== */
+.navbar {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 25px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+}
+
+.nav-left {
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.nav-logo {
+    width:50px;
+}
+
+.brand {
+    font-size:20px;
+    font-weight:bold;
+}
+
+.nav-center a {
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:18px;
+    transition:0.2s;
+}
+
+.nav-center a:hover {
+    color:#00e5ff;
+}
+
+.nav-center a.active {
+    color:#00e5ff;
+    border-bottom:2px solid #00e5ff;
+}
+
+.nav-right {
+    font-size:22px;
+}
+
+/* ===== PAGE CONTENT ===== */
+.page-header {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.page-header h1 {
+    font-size: 42px;
+}
+
+.page-header p {
+    color: #ccc;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    padding: 30px;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    background: rgba(42, 42, 64, 0.7);
+    padding: 20px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+    background: rgba(60,60,80,0.8);
+}
+
+.card img {
+    width: 130px;
+    height: 130px;
+    border-radius: 15px;
+    margin-right: 20px;
+}
+
+.text h3 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.text p {
+    color: #ddd;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    .grid {
+        grid-template-columns:1fr;
+    }
+    .card {
+        flex-direction:column;
+        text-align:center;
+    }
+    .card img {
+        margin:0 0 10px 0;
+    }
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+    
+    <div class="nav-left">
+        <img src="Logo.png" class="nav-logo">
+        <span class="brand">Frosty Drop</span>
+    </div>
+
+    <div class="nav-center">
+        <a href="index.html">Home</a>
+        <a href="categories.html" class="active">Categories</a>
+        <a href="products.html">Products</a>
+        <a href="services.html">Services</a>
+    </div>
+
+    <div class="nav-right">
+        🍓 🍍 🍊
+    </div>
+
+</nav>
+
+<div class="page-header">
+    <h1>🍸 Explore Our Categories</h1>
+    <p>Handcrafted beverages made with premium ingredients. From energizing juices to creamy iced coffees — find your perfect sip.</p>
+</div>
+
+<div class="grid">
+
+    <!-- Fresh Juices Card (enhanced with extra details) -->
+    <div class="card">
+        <img src="Juice.jpeg" alt="Fresh Juices - Citrus & berry blends">
+        <div class="text">
+            <h3>🥤 Fresh Juices</h3>
+            <p>Made from fresh fruits with no added sugar. Healthy and refreshing — cold-pressed daily.</p>
+            <div class="feature-list">
+                <span>🍊 Orange & Carrot</span>
+                <span>🍎 Green Detox</span>
+                <span>🍉 Watermelon Mint</span>
+            </div>
+            <div class="info-tag">✨ 100% natural | No preservatives</div>
+        </div>
+    </div>
+
+    <!-- Smoothies Card (extra info + ingredients) -->
+    <div class="card">
+        <img src="smoothe.jpg" alt="Creamy smoothies with superfoods">
+        <div class="text">
+            <h3>🥭 Smoothies</h3>
+            <p>Thick, creamy drinks blended with fruits, Greek yogurt, and oat milk. Perfect for breakfast or post-workout.</p>
+            <div class="feature-list">
+                <span>🥑 Berry Blast</span>
+                <span>🍌 Banana Protein</span>
+                <span>🥥 Tropical Mango</span>
+            </div>
+            <div class="info-tag">💪 Plant-based & protein options</div>
+        </div>
+    </div>
+
+    <!-- Iced Coffee Card (more details) -->
+    <div class="card">
+        <img src="Coffee.jpeg" alt="Iced coffee and cold brews">
+        <div class="text">
+            <h3>☕ Iced Coffee</h3>
+            <p>Cold coffee drinks perfect for hot weather. Crafted with single-origin beans and house-made vanilla syrup.</p>
+            <div class="feature-list">
+                <span>❄️ Cold Brew</span>
+                <span>🍦 Vanilla Latte</span>
+                <span>🍫 Mocha Frost</span>
+            </div>
+            <div class="info-tag">⚡ Caffeine kick + sugar-free syrups</div>
+        </div>
+    </div>
+
+    <!-- Special Drinks Card (expanded flavor range) -->
+    <div class="card">
+        <img src="Matche.jpeg" alt="Matcha & signature creations">
+        <div class="text">
+            <h3>🍹 Special Drinks</h3>
+            <p>Unique beverages with creative flavors: matcha lattes, lavender lemonade, sparkling refreshers, and seasonal specials.</p>
+            <div class="feature-list">
+                <span>🍵 Matcha Dream</span>
+                <span>🌸 Rose Spritzer</span>
+                <span>🍋 Honey Ginger Fizz</span>
+            </div>
+            <div class="info-tag">🎨 Limited-edition monthly specials</div>
+        </div>
+    </div>
+
+</div>
+
+<!-- Additional info section: more context about the categories (same design vibe) -->
+<div class="extra-category-info">
+    <div class="info-badge">
+        <strong>🥗 100% Natural</strong>
+        No artificial colors or flavors
+    </div>
+    <div class="info-badge">
+        <strong>🌱 Vegan Friendly</strong>
+        Plant milks & dairy-free options
+    </div>
+    <div class="info-badge">
+        <strong>⚡ Quick Pickup</strong>
+        Order ahead & skip the line
+    </div>
+    <div class="info-badge">
+        <strong>🏆 Award Winning</strong>
+        Best local beverage shop 2025
+    </div>
+</div>
+
+<!-- Featured seasonal & nutritional details (extra information that keeps same aesthetic) -->
+<div style="display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; margin: 10px 30px 20px;">
+    <div style="background: rgba(255,255,255,0.05); backdrop-filter: blur(4px); border-radius: 28px; padding: 18px 24px; max-width: 320px; text-align: center;">
+        <span style="font-size: 32px;">🍓</span>
+        <h4 style="margin: 8px 0 4px;">Seasonal Favorites</h4>
+        <p style="font-size: 13px;">Watermelon Fresca • Pumpkin Spice Iced Latte • Summer Berry Smash</p>
+    </div>
+    <div style="background: rgba(255,255,255,0.05); backdrop-filter: blur(4px); border-radius: 28px; padding: 18px 24px; max-width: 320px; text-align: center;">
+        <span style="font-size: 32px;">🏋️</span>
+        <h4 style="margin: 8px 0 4px;">Wellness Boost</h4>
+        <p style="font-size: 13px;">Immune shots (ginger+ turmeric) • Protein smoothies • Low-calorie juices</p>
+    </div>
+    <div style="background: rgba(255,255,255,0.05); backdrop-filter: blur(4px); border-radius: 28px; padding: 18px 24px; max-width: 320px; text-align: center;">
+        <span style="font-size: 32px;">🎁</span>
+        <h4 style="margin: 8px 0 4px;">Category Bundles</h4>
+        <p style="font-size: 13px;">Mix & match any 3 drinks for $14.99 — available in all categories!</p>
+    </div>
+</div>
+
+<!-- Call to action: explore products (extra link) -->
+<div class="cta-banner">
+    <h3>🥤 Can't decide? Build your own combo!</h3>
+    <p>Mix any juice, smoothie or iced coffee — our experts will craft your perfect drink.</p>
+    <a href="products.html" class="cta-btn">View Full Menu →</a>
+    <div style="margin-top: 12px; font-size: 13px;">✨ New: loyalty stamp card ✨</div>
+</div>
+
+<!-- Interactive note: category stats and customer favorites -->
+<div style="margin: 0 30px 20px; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+    <span style="background: #00e5ff20; padding: 6px 18px; border-radius: 40px;">🍹 Most ordered: Mango Tango Smoothie</span>
+    <span style="background: #00e5ff20; padding: 6px 18px; border-radius: 40px;">☕ Iced coffee bestseller: Caramel Cloud</span>
+    <span style="background: #00e5ff20; padding: 6px 18px; border-radius: 40px;">🥤 Juice cleanse packs available</span>
+</div>
+
+<footer>© 2026 Frosty Drop — Fresh Drinks. Modern Taste. | Explore all categories and find your new favorite drink</footer>
+
+<!-- Note: Images are referenced as originally (Juice.jpeg, smoothe.jpg, Coffee.jpeg, Matche.jpeg) 
+     This keeps full compatibility with original file structure. Added extra info & same design language -->
+</body>
+</html>
